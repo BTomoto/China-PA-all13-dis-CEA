@@ -1,0 +1,47 @@
+11-Nov-2026
+
+Dear Dr. Liu,
+
+Your manuscript entitled “Cost-effectiveness and economic value of a comprehensive physical activity promotion policy for adults in China” was reviewed by two experts in the field and the expert associate editor for JSHS.
+
+Unfortunately, the support from the review panel was not sufficient for further consideration of your manuscript by JSHS. Please consult the detailed feedback by the reviewers for more information.
+
+Note that JSHS receives many more manuscripts than we can publish. Therefore, only manuscripts that receive full support from the review panel and are deemed to have the potential for a significant impact in the field can be considered for publication.
+
+Let me take this opportunity to thank you for having chosen JSHS as the potential outlet for your research work. Your support of JSHS is greatly appreciated and we hope that you may consider JSHS for some of your future scientific research.
+
+Sincerely,
+
+Walter Herzog
+(co-editor in chief, JSHS)
+
+
+Reviewer(s)' Comments to Author:
+
+Reviewer#1
+Comments to the author:
+The question is timely and relevant to JSHS, and I appreciate the authors’ effort to connect national physical activity policy with health outcomes, implementation costs, and broader economic consequences. The age- and sex-specific analysis, supplementary comparisons, and availability of code are strengths. However, I would recommend to reject the current manuscript.
+
+The most immediate concern is the inconsistency between the Highlights and the main results. The Highlights report 5.88 million DALYs and 273,800 deaths averted over 10 years, whereas the Abstract and Table 1 report 3.09 million DALYs and approximately 149,300 deaths. The Highlights also give a 10-year cost per DALY of CNY 4,333, compared with CNY 8,341.63 in the Abstract. Medical savings and productivity gains differ substantially as well. These differences need to be reconciled across the manuscript, supplement, and corresponding model version before the results can be assessed confidently.
+
+My larger concern is how the policy assumptions translate into a credible national implementation scenario. For the comprehensive package, Table S8 specifies a 14% conditional reduction in insufficient activity, 80% effective coverage, and a 10-year scale-up period. These are explicitly described as study assumptions, which is acceptable for a scenario analysis, but the cited evidence does not yet provide a sufficiently transparent numerical bridge to these choices. I would like to see how intervention findings were translated into each parameter, how overlap between pathways was handled, and how the costed resources could deliver the assumed effective coverage across China. Lower coverage, slower implementation, and weaker or less persistent effects would be particularly useful scenarios, since coverage and maturity are fixed in the primary probabilistic analysis.
+
+The mapping from activity changes to disease outcomes also needs closer justification. The supplement applies the ischemic stroke relative risk to all three stroke subtypes; that extension should be supported or tested explicitly. The authors also acknowledge proxy matches between published exposure contrasts and the model’s threshold of 600 MET-min/week, but these matches and their implications need to be shown clearly for each outcome. Because annual potential impact fractions are applied to incidence, prevalent patient-years, deaths, and disability, the manuscript should explain how the lag assumptions produce clinically plausible changes in these different measures. This matters especially for dementia, which accounts for about 39% of the estimated 10-year medical savings.
+
+The economic uncertainty analysis deserves more attention. The authors appropriately acknowledge that it is separate from the joint health–policy cost analysis, but reconstructing outcomes from summary moments does not retain all the original dependencies. I would ask them either to carry the joint draws through the economic calculations or show that their conclusions are robust to alternative dependence assumptions. Sections A8.3 and A9.3 also explicitly leave some sampling specifications undocumented; these should be reported alongside a clearly identified code and input version. The fiscal interpretation should remain cautious: the 10-year public payer net-cost interval crosses zero, and Table S38 gives a 62% probability of net savings.
+
+I found the fully incremental comparisons in Tables S20–S21 particularly informative, and they deserve greater prominence. Over five years, moving from integrated sports and health services (S4) to the comprehensive package costs approximately CNY 267,203 per additional DALY, and S4 has the highest expected net monetary benefit at all three stated thresholds. The 10-year comparison is more favorable to the comprehensive package, but its probability of being the best option at CNY 50,000 per DALY is 79.26%. That is a different decision question from whether it is cost-effective against baseline alone. The discussion should make this distinction clear and consistently describe the primary ICER as policy implementation cost per DALY, with medical savings and broader benefits evaluated separately.
+
+Overall, I see potential in the study, but the present estimates are not yet sufficiently consistent and well supported to underpin a strong national investment recommendation.
+
+
+Reviewer#2
+Comments to the author:
+
+The manuscript evaluates a comprehensive national physical-activity policy package for Chinese adults using an age- and sex-stratified comparative-risk and economic decision model. The study addresses an important and timely policy question, the modeling effort is substantial, and the topic fits JSHS well and has clear public-health relevance. The analysis is unusually broad, integrating DALYs, mortality, implementation costs, direct medical savings, public-payer consequences, productivity, probabilistic sensitivity analysis, and alternative implementation pathways.
+
+However, I have concerns about whether the main conclusions are adequately supported. The principal estimates depend heavily on author-specified policy effects, coverage, implementation maturity, disease lags, reconstructed implementation costs, and incompletely documented uncertainty structures. Several of these assumptions are held fixed in the probabilistic analysis, so the reported cost-effectiveness and its uncertainty largely reflect the assumptions themselves. Specifically, the estimated policy benefits arise from a chain of consequential assumptions rather than from observed national implementation evidence. The comprehensive package assumes a 14% conditional reduction in insufficient physical activity, 80% effective coverage, and a 10-year maturation period; several disease lags are prespecified; implementation costs rely on proxies and reconstructed quantities; and key sampling details and cross-parameter dependencies are not itemized. Because these assumptions drive exposure change, health benefit, cost-effectiveness, and socioeconomic return, conventional sensitivity analysis cannot fully establish validity. In addition, the model applies potential impact fractions separately to incidence, prevalence, and mortality without modeling disease progression over time. This yields internally inconsistent estimates (e.g., type 2 diabetes and dementia savings that exceed what the averted new cases could produce) and likely overstates medical cost savings. Finally, comparing the comprehensive package with baseline trends obscures the decision-relevant comparison. In the supplementary incremental analysis, the package is not cost-effective at 5 years relative to integrated sports and health services alone, and its additional health gain at 10 years is highly uncertain.
+
+There is also a material internal inconsistency: the Highlights report 5.88 million DALYs and 273,800 deaths averted at 10 years, CNY 87.35 billion in medical savings, and CNY 303.72 billion in productivity gains, whereas the Abstract and main Results report 3.09 million DALYs, 149,300 deaths, CNY 43.81 billion in medical savings, and CNY 134.41 billion in productivity gains. This discrepancy is substantive, not cosmetic.
+
+Because these issues are fundamental, the manuscript would require substantial reanalysis beyond what a revision could adequately address. In my view, the paper is potentially valuable as an exploratory policy-modeling study, but it does not meet the JSHS threshold for publication.

@@ -1,0 +1,5 @@
+Verified 2448 input strata, 1872 scenario-year-disease rows, 29 worksheets.
+Workbook sheets and cells matched: 29 176332
+01_综合结果与标杆对照.docx: document/header/footer XML matched; 6/6 identical images
+02_研究结果的解释与政策含义.docx: document/header/footer XML matched; 0/0 identical images
+03_研究方法与逐项文献依据.docx: document/header/footer XML matched; 0/0 identical images
