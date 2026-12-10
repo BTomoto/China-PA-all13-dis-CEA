@@ -1,0 +1,17 @@
+item,项目,group_role,annual_current_100m_cny,annual_real_growth_pct
+gdp,国内生产总值,total,1401879,5.0
+primary,第一产业,three_sectors,93347,3.9
+secondary,第二产业,three_sectors,499653,4.5
+tertiary,第三产业,three_sectors,808879,5.4
+agriculture,农林牧渔业,industry,99107,4.1
+industry,工业,industry,416826,5.8
+manufacturing,制造业,subset_of_industry,346747,6.1
+construction,建筑业,industry,86425,-1.1
+trade,批发和零售业,industry,145808,5.0
+transport,交通运输、仓储和邮政业,industry,62092,5.2
+hotel,住宿和餐饮业,industry,26403,4.9
+finance,金融业,industry,101337,4.5
+real_estate,房地产业,industry,83024,0.2
+information,信息传输、软件和信息技术服务业,industry,70599,11.1
+business,租赁和商务服务业,industry,63666,10.3
+other,其他行业,industry,246593,5.0
