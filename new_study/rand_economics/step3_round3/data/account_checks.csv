@@ -1,0 +1,7 @@
+check,year,unit,left,right,left_minus_right
+io_published_vs_domestic_compensation,2023,100m_current_CNY,687230.1,687230.1,0.0
+io_sector_sum_vs_published,2023,100m_current_CNY,687230.2,687230.1,0.1
+domestic_payments_vs_control,2023,100m_current_CNY,687230.1,687230.1,0.0
+net_cross_border_compensation,2023,100m_current_CNY,505.9,505.9,0.0
+year_end_vs_2025_statistical_bulletin,2025,persons_end_year,725040000,725040000.00,0.00
+base_vs_endpoint_average,2025,employed_person_years,729715000,729715000,0
