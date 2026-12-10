@@ -1,0 +1,20 @@
+item,year,value,unit,vintage,source
+Ic_Struc,2023,35135028.0,current national price units; used as ratio,PWT 11.0 capital detail,https://dataverse.nl/api/access/datafile/554029
+Ic_Mach,2023,8659367.0,current national price units; used as ratio,PWT 11.0 capital detail,https://dataverse.nl/api/access/datafile/554029
+Ic_TraEq,2023,6164135.5,current national price units; used as ratio,PWT 11.0 capital detail,https://dataverse.nl/api/access/datafile/554029
+Ic_Other,2023,2152700.75,current national price units; used as ratio,PWT 11.0 capital detail,https://dataverse.nl/api/access/datafile/554029
+Nc_Struc,2023,371529248.0,current national price units; used as ratio,PWT 11.0 capital detail,https://dataverse.nl/api/access/datafile/554029
+Nc_Mach,2023,47347984.0,current national price units; used as ratio,PWT 11.0 capital detail,https://dataverse.nl/api/access/datafile/554029
+Nc_TraEq,2023,24828008.0,current national price units; used as ratio,PWT 11.0 capital detail,https://dataverse.nl/api/access/datafile/554029
+Nc_Other,2023,7132669.0,current national price units; used as ratio,PWT 11.0 capital detail,https://dataverse.nl/api/access/datafile/554029
+delta,2023,0.0492860600352287,fraction,PWT 11.0,https://dataverse.nl/api/access/datafile/554105
+labsh,2023,0.561180591583252,fraction,PWT 11.0,https://dataverse.nl/api/access/datafile/554105
+real_GDP_growth,2026,4.5,percent,IMF WEO October 2026,https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH/CHN
+real_GDP_growth,2027,4.0,percent,IMF WEO October 2026,https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH/CHN
+real_GDP_growth,2028,4.0,percent,IMF WEO October 2026,https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH/CHN
+real_GDP_growth,2029,3.7,percent,IMF WEO October 2026,https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH/CHN
+real_GDP_growth,2030,3.3,percent,IMF WEO October 2026,https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH/CHN
+NE.EXP.GNFS.CN,2025,29539274695300.0,current CNY,WDI 2026-11-11,https://api.worldbank.org/v2/country/CHN/indicator/NE.EXP.GNFS.CN?format=json&date=2025
+NE.IMP.GNFS.CN,2025,23670995960100.0,current CNY,WDI 2026-11-11,https://api.worldbank.org/v2/country/CHN/indicator/NE.IMP.GNFS.CN?format=json&date=2025
+NY.GDP.MKTP.CN,2025,140187920000000.0,current CNY,WDI 2026-11-11,https://api.worldbank.org/v2/country/CHN/indicator/NY.GDP.MKTP.CN?format=json&date=2025
+gross_formation_pct_gdp,2025,38.8,percent,IMF 2025 Article IV staff estimate; Table 1,https://www.imf.org/-/media/files/publications/cr/2026/english/1chnea2026001-source-pdf.pdf

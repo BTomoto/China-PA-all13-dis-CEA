@@ -1,0 +1,8 @@
+extract_key,raw_sha256,source_url
+pwtmain,7b337e94f39dfe304bc459e433f8ce0624496c812707ae0c924888f5142b3ab3,https://dataverse.nl/api/access/datafile/554105
+pwtcap,37c7449ff30a91e4597c2a06fa947c5a4b40376fc6b89d86bc93b1f8ebcbcf2c,https://dataverse.nl/api/access/datafile/554029
+weo,5200170b0f19f025e4e0a4e7685d8d5182e11068bff6ef4c92aea400739f0148,https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH/CHN
+imf,3cc7e016437c62471d2414c0bae8a3c694fce978833ca49a26b1696fcb3ecbcc,https://www.imf.org/-/media/files/publications/cr/2026/english/1chnea2026001-source-pdf.pdf
+NE.EXP.GNFS.CN,316c62a5c6ef6cedfcb62c68e3a67a60a82adf1c9bc5854b90bc4d5436b0b6ec,https://api.worldbank.org/v2/country/CHN/indicator/NE.EXP.GNFS.CN?format=json&date=2025
+NE.IMP.GNFS.CN,c6b2ad0fa22e82fc20799a89c73690f7f1b88f0f4b68d7714621e85556191bba,https://api.worldbank.org/v2/country/CHN/indicator/NE.IMP.GNFS.CN?format=json&date=2025
+NY.GDP.MKTP.CN,892d9ca7fe782b4ef9d80cfcb6d21651566aec1e648af5e53983608e012fe24d,https://api.worldbank.org/v2/country/CHN/indicator/NY.GDP.MKTP.CN?format=json&date=2025
