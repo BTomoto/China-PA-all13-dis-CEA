@@ -1,0 +1,3 @@
+contrast,adjusted_hr,hr_lower,hr_upper,deaths,participants,source
+moderate_to_moderate,0.25,0.13,0.47,15,796,https://doi.org/10.46234/ccdcw2024.215
+high_to_high,0.25,0.16,0.41,44,2137,https://doi.org/10.46234/ccdcw2024.215
