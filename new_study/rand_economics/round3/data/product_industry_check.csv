@@ -1,0 +1,14 @@
+比较组,product_ids,industry_ids,io_product_va,industry_va,industry_minus_product
+农林牧渔业,S01,agriculture,95232.9,93967.0,-1265.9
+采矿业,S02,mining,42966.5,35613.9,-7352.6
+制造业,S03|S04|S05|S06|S07|S08|S09|S10,manufacturing,312777.7,323754.6,10976.9
+电热燃水,S11,utilities,33118.9,32814.5,-304.4
+建筑,S12,construction,92924.6,86640.6,-6284.0
+批发零售,S13,trade,119720.5,130809.7,11089.2
+交通仓储邮政,S14,transport,57967.0,56438.3,-1528.7
+住宿餐饮,S15,hotel,23626.7,23084.2,-542.5
+信息服务,S16,information,58434.0,57498.4,-935.6
+金融,S17,finance,93926.9,93926.9,0.0
+房地产,S18,real_estate,83321.6,87981.5,4659.9
+租赁商务,S19,business,52544.9,50438.9,-2106.0
+其余服务,S20,research|environment|resident_services|education|health|culture|public_admin,234403.0,221303.3,-13099.7
