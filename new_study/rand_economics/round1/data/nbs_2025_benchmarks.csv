@@ -1,0 +1,8 @@
+id,指标,值,单位,统计口径,用途,年度,发布日,来源
+gdp,国内生产总值,140187.9,十亿元人民币,当年现价，年度流量,2025基年总量,2025,2026-02-28,https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html
+va_primary,第一产业增加值,9334.7,十亿元人民币,当年现价，年度流量,核对增加值,2025,2026-02-28,https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html
+va_secondary,第二产业增加值,49965.3,十亿元人民币,当年现价，年度流量,核对增加值,2025,2026-02-28,https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html
+va_tertiary,第三产业增加值,80887.9,十亿元人民币,当年现价，年度流量,核对增加值,2025,2026-02-28,https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html
+gdp_growth_real,GDP实际增速,5.0,百分数,不变价，同比,基年实绩。未来增长需另设基线,2025,2026-02-28,https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html
+employed,全国就业人数,725.04,百万人,年末人数，全国就业口径,总量核对。与20–64岁建模人口分母有别,2025,2026-02-28,https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html
+urban_employed,全国城镇就业人数,475.35,百万人,年末人数，全国城镇就业口径,城镇为全国子集,2025,2026-02-28,https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html

@@ -1,0 +1,6 @@
+research,原表,人群,性别,暴露或变化,参照,指标,估计值,95%下限,95%上限,组内死亡,组人数,观察人年,适用性,来源
+He2024,Table 2 Total,中国10省20个监测点,合计,低至低,低至低,adjusted HR,1,,,28,337,4016.58,观察参照,https://doi.org/10.46234/ccdcw2024.215
+He2024,Table 2 Total,中国10省20个监测点,合计,低至中,低至低,adjusted HR,0.36,0.18,0.71,12,338,4095.75,跨过600，随访时处于整个中等区间,https://doi.org/10.46234/ccdcw2024.215
+He2024,Table 2 Total,中国10省20个监测点,合计,低至高,低至低,adjusted HR,0.31,0.15,0.64,10,375,4527.68,跨至高活动量，单列,https://doi.org/10.46234/ccdcw2024.215
+RAND2019,Table B.6 All activity,亚洲荟萃回归,女,中等,不足,modelled RR,0.83,0.79,0.88,,,,外部比较：中等组采用约500–600的参照阈值,https://www.rand.org/content/dam/rand/pubs/research_reports/RR4200/RR4291/RAND_RR4291.pdf#page=174
+RAND2019,Table B.6 All activity,亚洲荟萃回归,男,中等,不足,modelled RR,0.89,0.85,0.94,,,,外部比较：中等组采用约500–600的参照阈值,https://www.rand.org/content/dam/rand/pubs/research_reports/RR4200/RR4291/RAND_RR4291.pdf#page=174

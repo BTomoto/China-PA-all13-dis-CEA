@@ -1,0 +1,20 @@
+模块,文件路径或URL,来源类型,原文件行数_不含表头,原文件列数,包内原文件SHA256,本轮状态,用途与待办
+人口,audit/core/input/population.csv,V1.2L包内文件,204,8,b1c17883e9ce6dee112fb7adaf1b4a69577e49929dc229078b40496acda11728,可复用,WPP 2024中国20岁及以上，年度×年龄×性别；已与暴露文件逐键核对
+不足率来源,audit/core/input/survey.csv,V1.2L包内文件,18,18,bfd06ab197b43b0326d5da8eb5210f47e7f7f715554de278d4b834df46d6bb3d,可复用,2018年调查汇总；使用V1.2L对各人口层的既有映射
+情景分层,audit/prior/scenario_cells.csv.gz,V1.2L包内文件,69252,24,033dde4766d795ad05f2eeaac8a2df662e691920a7980ac6828a25d0e808fcc7,已提取,取三种轨迹，各疾病重复分层去重后为612行。只取人口和暴露字段
+就业比例,audit/core/input/employment.csv,V1.2L包内文件,22,7,74890acf00a2184428f2da5c35d665836337cf462f694ec8f334aeef1d4cb85b,条件复用,主用七普局部分性别近似；需追溯年龄、性别和分母，65岁以上不进入主要劳动冲击
+就业核对,audit/core/input/employment_annual.csv,V1.2L包内文件,1044,5,2218146f10fba9e49309f58b5e7653dd99a79f1dd44f4111db202e4440e7def8,仅核验,按64岁上限核对新增达标就业人群。尚未计入死亡及存活
+死亡基准,branch/input/background.csv,V1.2L包内文件,16,4,22034f425723b6e35212d228bdbdc066f5f233c10d385bf202aa73a8e708e47e,条件复用,20至95岁16个年龄起点、男女分列，年度瞬时风险强度。核实来源年及与2025–2030逐年生命表的一致性
+病种汇总,data/13病订正明细.csv,V1.2L包内文件,13,14,484b503e11090e429f7dd073c95983bfd4396bcfe26885596e256a39e5d2a709,健康结局范围,最新订正表。NE表示此口径未估
+病种精度,data/diseases.csv,V1.2L包内文件,13,13,09b04afa0d6bc592618adb6d1d46ec4697d3eb85df920b33901149c32a697ddb,健康结局范围,核验六年P15可用性；按病种汇总，估价前须取逐年事件或患病人年
+候选费用,audit/core/input/cost_source.csv,V1.2L包内文件,11,7,dd0d8714a1316f0c916066e32a5432f96232aa78fca190c145bc494f1e0c0917,待逐项筛选,11行，含同一卒中总价及两分项。9种疾病有线索
+价格指数,audit/core/input/prices.csv,V1.2L包内文件,14,4,fae5e08c1300a5c14f601047f79832d4e84c18871fb31d27399cde6ad68a4fcb,条件复用,核对基年及适用指数，早于现有序列的费用需要补齐相应年度
+旧费用结果,audit/core/input/cost_total.csv,V1.2L包内文件,203,9,5bf0189a8263c313ffb8d70d6d6ce529df1c9cf7612e5d143d4db05ca10202b6,仅历史核对,保留来源定位，正式医疗支出以匹配的健康结局和单位成本重算
+中国死亡效应,https://doi.org/10.46234/ccdcw2024.215,公开来源,,,,已入候选表,He等表2。仍需核对六年时滞、分组和选择偏倚
+RAND死亡效应,https://www.rand.org/content/dam/rand/pubs/research_reports/RR4200/RR4291/RAND_RR4291.pdf#page=174,公开来源,,,,已入候选表,表B.6亚洲总活动、中等对不足，按性别作为对照
+2025国民经济基准,https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html,公开来源,,,,7项已录入,加入2025年发布口径的GDP、增加值、实际增速和就业总量（公报发布于2026年）
+2023投入产出表中间使用,https://www.stats.gov.cn/sj/ndsj/2025/html/C03-21.jpg,公开来源,,,,已定位，未录入整表,2025年鉴表3-21，20部门，下一轮核实金额与中间使用矩阵
+2023投入产出表最终使用,https://www.stats.gov.cn/sj/ndsj/2025/html/C03-22.jpg,公开来源,,,,已定位，未录入整表,2025年鉴表3-22，核对最终需求、进出口、增加值和单位
+2023非竞争型投入产出表,https://www.stats.gov.cn/sj/ndsj/2025/html/C03-23.jpg,公开来源,,,,已定位，未录入整表,2025年鉴表3-23，核对国内货与进口品的区分
+2023非金融交易资金流量,https://www.stats.gov.cn/sj/ndsj/2025/html/C03-15.jpg,公开来源,,,,已定位，未录入整表,2025年鉴表3-15，核对住户、政府、企业、国外部门收支以建SAM
+部门与账户说明,https://www.stats.gov.cn/sj/ndsj/2025/html/sm03.htm,公开来源,,,,已核官网,投入产出20×20，资金流量机构部门，使用时保留统计口径
