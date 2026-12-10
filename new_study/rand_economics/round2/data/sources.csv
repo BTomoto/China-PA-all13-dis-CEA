@@ -1,0 +1,15 @@
+local_source_name,source_url,scope,sha256_download,bytes_download
+C03-21.jpg,https://www.stats.gov.cn/sj/ndsj/2025/html/C03-21.jpg,《中国统计年鉴2025》表3-21,6cf2691dc5c35f162f29ce4690b70601b9fabc88521bf9e60cbce33d35da7b5a,689454
+C03-22.jpg,https://www.stats.gov.cn/sj/ndsj/2025/html/C03-22.jpg,《中国统计年鉴2025》表3-22,b82b953897b9492510ec223f959b56589da770e31aeafef823685397b6dd7f57,256045
+C03-23.jpg,https://www.stats.gov.cn/sj/ndsj/2025/html/C03-23.jpg,《中国统计年鉴2025》表3-23,59065013c5b2023d344560e4f6db1c788fba2796cd5067e1869ed317a28ecc91,867100
+C03-15.jpg,https://www.stats.gov.cn/sj/ndsj/2025/html/C03-15.jpg,《中国统计年鉴2025》表3-15,c17cdd274c9c7f456e8017717924a83611c47661707f0266846d7e2108aff6ca,340035
+B0104.jpg,https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/html/B0104.jpg,七普长表 1-4 年龄分母,218bd372da8afd2ec76f1af2a31db85eb26180be0ec05718827c4c1c48fcb2cd,668535
+B0401.jpg,https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/html/B0401.jpg,七普长表 4-1 全国行复核就业分子,bdbc38fef8d50524b0c9588e066a28166eea1964272482355b0faaee28383de2,1194387
+B0403.jpg,https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/html/B0403.jpg,七普长表 4-3 年龄、性别就业分子,010c481627242f72c4e68a9dd9eb486876e552242a506800e778138421dd839f,347043
+wpp.gz,https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Life_Table_Abridged_Medium_2024-2100.csv.gz,"UN DESA WPP 2024, medium projection, abridged life table",3aa9b324ba654ae61e292889be0677d30d97061a30c2c05a0ecc86cc2c5c8159,148739104
+annual.gz,https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz,"UN DESA WPP 2024, total deaths in thousands, crude death rate per 1000",286ac36bb1415e2e1ade03acfef0a29f0e4c087e2f78e38c48f50c5df89082bc,16557272
+,https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202412/t20241227_1957915.html,2023年修订GDP和三次产业，亿元,,
+,https://www.stats.gov.cn/xxgk/sjfb/tjgb2020/202602/t20260228_1962662.html,2025年经济社会统计公报，死亡总数与GDP基准,,
+,https://github.com/BTomoto/China-PA-all13-dis-CEA/blob/e307f03b1fb824711365378c940bcd0c25544d86/new_study/round5_dynamic_calibration_20261112/reports/DATA_PROVENANCE_AUDIT.md,GBD 2023历史参数原始来源及校验说明,,
+,https://github.com/BTomoto/China-PA-all13-dis-CEA/blob/e307f03b1fb824711365378c940bcd0c25544d86/new_study/round5_dynamic_calibration_20261112/inputs/other_cause_mortality.csv,历史32个年龄性别分层的全因风险字段,,
+,https://www.stats.gov.cn/sj/ndsj/2025/html/sm03.htm,投入产出与资金流量账户定义,,
