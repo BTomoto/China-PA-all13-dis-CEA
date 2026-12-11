@@ -1,0 +1,9 @@
+key,disease,value,currency,cny_per_unit,price_year,locator,scope,url
+HT_out,hypertension,1616,CNY,1,2021,表2单纯高血压,某市两病门特仅有高血压诊断组的年度医疗总费（含自付与报销；可有器官损伤）,https://html.rhhz.net/ZGWSZY/html/2022-6-717.htm
+HT_yunnan_out,hypertension,228.4,USD,6.45,2021,表3 Total 2021,云南农村三县原研究的年度门诊人均分项,https://doi.org/10.1136/bmjopen-2023-076694
+HT_yunnan_in,hypertension,1664.2,USD,6.45,2021,表3 Total 2021,云南农村三县原研究的年度住院人均分项,https://doi.org/10.1136/bmjopen-2023-076694
+HT_yunnan_rx,hypertension,249,USD,6.45,2021,表3 Total 2021,云南农村三县原研究的年度自购药人均分项,https://doi.org/10.1136/bmjopen-2023-076694
+DM_claim,T2D,1878,CNY,1,2015,表4总费用均数,桐乡年龄≥35岁管理与参保人群中有糖尿病相关理赔且该年无特定并发症理赔者；诊疗全项,https://doi.org/10.1111/jdi.12897
+IHD_admit,IHD,14060.2,CNY,1,2019,第7-2节,中国医院缺血性心脏病次均住院价；覆盖首次及复次,https://www.nccd.org.cn/Sites/Uploaded/File/2023/6/中国心血管健康与疾病报告2021.pdf#page=225
+IHD_hqms,IHD,14234.6,CNY,1,2023,表5-1-4冠心病,中国HQMS主诊断冠心病836.8万人次；另一样本和年份作价格对照,https://www.nccd.org.cn/Sites/Uploaded/File/2025/12/中国心血管健康与疾病报告2024.pdf#page=287
+cardia_admit,stomach_cancer,50330,CNY,1,2016,结果及补充表2,北大10院2014–2018年病理确诊贲门癌住院患者仅保留首次记录；2016为暂用价年,https://doi.org/10.4251/wjgo.v14.i11.2238
