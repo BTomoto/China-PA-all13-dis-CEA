@@ -1,0 +1,6 @@
+survey_year,age_group,treated_percent,ci_low_percent,ci_high_percent,denominator,source
+2018,40–49,26.5,24.9,28.2,全国该年龄组高血压患者（现患）,https://www.nccd.org.cn/Sites/Uploaded/File/2025/12/中国心血管健康与疾病报告2024.pdf#page=74
+2018,50–59,39.3,37.7,40.9,全国该年龄组高血压患者（现患）,https://www.nccd.org.cn/Sites/Uploaded/File/2025/12/中国心血管健康与疾病报告2024.pdf#page=74
+2018,60–69,45.0,43.3,46.8,全国该年龄组高血压患者（现患）,https://www.nccd.org.cn/Sites/Uploaded/File/2025/12/中国心血管健康与疾病报告2024.pdf#page=74
+2018,70–79,50.0,48.1,52.0,全国该年龄组高血压患者（现患）,https://www.nccd.org.cn/Sites/Uploaded/File/2025/12/中国心血管健康与疾病报告2024.pdf#page=74
+2018,80+,48.2,45.1,51.3,全国该年龄组高血压患者（现患）,https://www.nccd.org.cn/Sites/Uploaded/File/2025/12/中国心血管健康与疾病报告2024.pdf#page=74
