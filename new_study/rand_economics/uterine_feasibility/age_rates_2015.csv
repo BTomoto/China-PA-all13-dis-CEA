@@ -1,0 +1,15 @@
+age_start,marker_x_px,rate_per_100k_women,graph_lower,graph_upper,basis
+20,427,,0.0,0.7,bounded_by_urban_rural_traces
+25,470,,0.4,1.2,bounded_by_urban_rural_traces
+30,512,,1.1,1.9,bounded_by_urban_rural_traces
+35,554,,2.3,3.4,bounded_by_urban_rural_traces
+40,596,,6.1,7.6,bounded_by_urban_rural_traces
+45,639,13.5,,,digitised_national_marker
+50,680,19.7,,,digitised_national_marker
+55,723,21.96,,,published_text_and_figure_label
+60,765,20.7,,,digitised_national_marker
+65,807,16.7,,,digitised_national_marker
+70,849,13.6,,,digitised_national_marker
+75,892,10.8,,,digitised_national_marker
+80,934,8.5,,,digitised_national_marker
+85,976,5.4,,,digitised_national_marker
