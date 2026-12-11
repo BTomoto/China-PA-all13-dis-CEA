@@ -1,0 +1,20 @@
+{
+  "employment_rebuild_max_py": 2.473592758178711e-06,
+  "summary_max_diff_cumulative_employed_py": 5.575362592935562e-06,
+  "summary_max_diff_cumulative_gain_100m": 3.5623108018967287e-08,
+  "summary_max_diff_pv3_gain_100m": 3.22095630167496e-08,
+  "summary_max_diff_gain_2030_100m": 1.2107207680855936e-08,
+  "summary_max_diff_gain_2030_pct": 7.132705884260737e-13,
+  "annual_rows": 1044,
+  "six_year_paths": 174,
+  "central_employment_rows": 396,
+  "zero_gain_max_100m": 0.0,
+  "baseline_max_diff_100m": 1.0011717677116394e-08,
+  "annual_gain_max_diff_100m": 1.2107207680855936e-08,
+  "pct_max_diff": 7.132705884260737e-13,
+  "stock_recursion_max_diff_100m": 9.313225746154785e-09,
+  "production_expenditure_max_diff_100m": 1.4593937175073701e-09,
+  "independent_central_max_diff_100m": 4.1324312860524515e-09,
+  "max_abs_opening_stock_difference_100m": 2.981666469281663e-09,
+  "max_abs_investment_difference_100m": 1.128505289216264e-09
+}
