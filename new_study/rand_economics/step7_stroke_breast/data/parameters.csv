@@ -1,0 +1,18 @@
+key,value,unit,year_or_period,status,source
+stroke_admission,10644.39,CNY/admission,2023,HQMS表26；全部缺血性卒中入院的次均总费用,https://doi.org/10.1136/svn-2026-005565
+stroke_follow,8468.88,CNY/one-year survivor,2017–18入组随访12个月；价格年未明，用2018代理,20院520例；表3只取随访部分,https://doi.org/10.1136/svn-2023-002296
+stroke_original_index,18143.79,CNY/one-year survivor,同上,同一队列首次住院仅用于另建整条幸存者对照情景,https://doi.org/10.1136/svn-2023-002296
+stroke_original_total,26612.67,CNY/one-year survivor,同上,原文首年总费，已含上述两项,https://doi.org/10.1136/svn-2023-002296
+stroke_inpatient_fatality,0.009,proportion,中国多院首发住院队列,住院期间病死率,https://pubmed.ncbi.nlm.nih.gov/34329730/
+stroke_postdischarge_fatality,0.060,proportion,中国多院首发住院队列,出院者随访12个月病死率；近似首发至一年,https://pubmed.ncbi.nlm.nih.gov/34329730/
+stroke_admission_2019,9811.18,CNY/admission,2019,国家心血管病中心历史单位费用对照,https://www.nccd.org.cn/Sites/Uploaded/File/2023/6/中国心血管健康与疾病报告2021.pdf
+breast_op,8622,USD/completed initial surgical pathway,2022,17省医院表4；非医疗费已剔除,https://doi.org/10.1186/s12913-024-11514-x
+breast_nonop,11118,USD/completed initial nonsurgical pathway,2022,同表；互斥初治路径,https://doi.org/10.1186/s12913-024-11514-x
+breast_op_excl_comp,8537,USD/completed initial surgical pathway,2022,原文进一步扣除并发症归因费用的口径 敏感性,https://doi.org/10.1186/s12913-024-11514-x
+breast_nonop_excl_comp,11009,USD/completed initial nonsurgical pathway,2022,同上,https://doi.org/10.1186/s12913-024-11514-x
+op_count,4078,treated female patients,1999–2008,接受手术人数；作为已初治者路径构成的历史近似,https://doi.org/10.1186/1471-2407-11-364
+treated_count,4211,treated female patients,1999–2008,入选须接受治疗，不能提供全体新发患者治疗完成率,https://doi.org/10.1186/1471-2407-11-364
+fx_2022,6.73,CNY/USD,2022,原研究换算率,https://doi.org/10.1186/s12913-024-11514-x
+coverage_illustration,0.80,completion fraction,假设,参照WHO目标数值设情景；全面规范多模式治疗与本研究初治完成定义有别,https://www.who.int/initiatives/global-breast-cancer-initiative
+breast_compare_2014,7527,USD/patient,2014,37中心女性患者全部观测诊疗期医疗均费，外部参照,https://doi.org/10.1111/ajco.12703
+breast_compare_fx,6.20,CNY/USD,2014,按原文表1的人民币和美元收入分组近似反推，仅对照,https://doi.org/10.1111/ajco.12703

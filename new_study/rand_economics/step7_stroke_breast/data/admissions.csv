@@ -1,0 +1,7 @@
+sex,age_group,admitted,incident_IS
+Male,20-44,4,8
+Female,20-44,4,9
+Male,45-64,103,183
+Female,45-64,66,120
+Male,65+,74,179
+Female,65+,63,146
